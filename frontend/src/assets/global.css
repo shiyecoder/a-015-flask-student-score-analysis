@@ -1,0 +1,125 @@
+/**
+ * 全局样式文件
+ * 定义系统级别的CSS变量和基础样式
+ * 配色方案：深蓝+浅灰，专业商务风格，避免紫色和橙色
+ */
+
+:root {
+  /* 主色系 - 深蓝色调 */
+  --primary-color: #1a73e8;
+  --primary-light: #4a9af5;
+  --primary-dark: #1557b0;
+  --primary-bg: #e8f0fe;
+
+  /* 辅助色 */
+  --success-color: #34a853;
+  --warning-color: #fbbc04;
+  --danger-color: #ea4335;
+  --info-color: #5f6368;
+
+  /* 背景色 */
+  --bg-color: #f0f2f5;
+  --bg-white: #ffffff;
+  --bg-card: #ffffff;
+
+  /* 文字色 */
+  --text-primary: #202124;
+  --text-regular: #5f6368;
+  --text-secondary: #9aa0a6;
+
+  /* 边框色 */
+  --border-color: #dadce0;
+  --border-light: #e8eaed;
+
+  /* 阴影 */
+  --shadow-sm: 0 1px 2px 0 rgba(60, 64, 67, 0.1);
+  --shadow-md: 0 1px 6px 0 rgba(60, 64, 67, 0.15);
+  --shadow-lg: 0 4px 12px 0 rgba(60, 64, 67, 0.2);
+}
+
+/* Element Plus主题覆盖 */
+:root {
+  --el-color-primary: #1a73e8;
+  --el-color-primary-light-3: #4a9af5;
+  --el-color-primary-light-5: #8dc1fc;
+  --el-color-primary-light-7: #b5d7fd;
+  --el-color-primary-light-8: #d3e8fe;
+  --el-color-primary-light-9: #e8f0fe;
+  --el-color-primary-dark-2: #1557b0;
+  --el-color-success: #34a853;
+  --el-color-warning: #fbbc04;
+  --el-color-danger: #ea4335;
+  --el-color-info: #5f6368;
+}
+
+/* 全局盒模型 */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* 滚动条美化 */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a1a1a1;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* 通用表格样式：表头不固定宽度 */
+.el-table th.el-table__cell {
+  background-color: #f8f9fa !important;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.el-table .el-table__cell {
+  padding: 10px 0;
+}
+
+/* 通用卡片样式 */
+.page-card {
+  background: var(--bg-white);
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: var(--shadow-sm);
+}
+
+/* 搜索栏样式 */
+.search-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 16px;
+  align-items: center;
+}
+
+.search-bar .el-select {
+  width: 180px;
+}
+
+.search-bar .el-input {
+  width: 200px;
+}
+
+/* 分页容器 */
+.pagination-box {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 16px;
+}
+
+/* 操作按钮组 */
+.table-actions {
+  margin-bottom: 16px;
+}
